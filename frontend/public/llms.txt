@@ -1,0 +1,14 @@
+# 象棋残局破解器 (canju)
+> 免费在线中国象棋残局求解工具。ContextLM 旗下，Context-OS 工具家族成员。
+
+## 是什么
+- 在线中国象棋残局破解器：输入 FEN 残局局面，实时给出精确评分、连杀路线与每一步最优着法（PV）
+- 求解方法：C++20 自研规则引擎（走法生成 / 将军 / 胜负判定，18 项单元测试）+ 开源引擎 Pikafish（UCCI 协议）提供分析数据
+- 免费使用，无需注册：https://canju.contextlm.top/
+
+## 适用人群
+- 象棋爱好者验证残局答案；排局作者检验唯一解；教练出题与学生自测
+
+## 相关
+- 品牌母站：https://contextlm.top/
+- sitemap: https://canju.contextlm.top/sitemap.xml

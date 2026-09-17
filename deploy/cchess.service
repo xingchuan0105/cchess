@@ -1,0 +1,15 @@
+[Unit]
+Description=cchess server (中国象棋残局求解)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/opt/cchess/server --port 8080 --engine /opt/cchess/pikafish --variant xiangqi --pool 2 --max-depth 25 --rank-base 1
+Restart=on-failure
+RestartSec=3
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/cchess
+
+[Install]
+WantedBy=multi-user.target

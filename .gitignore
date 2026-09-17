@@ -1,0 +1,12 @@
+build/
+out/
+node_modules/
+dist/
+engine/pikafish
+engine/*.nnue
+*.o
+*.a
+.vscode/
+.cache/
+clangd-index/
+compile_commands.json

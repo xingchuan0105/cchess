@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>象棋残局破解器 — 在线中国象棋残局求解</title>
+    <meta
+      name="description"
+      content="在线中国象棋残局破解工具：输入 FEN 局面，内置 C++ 规则引擎与 Pikafish 强力分析，实时给出评分、连杀路线与最优着法。免费使用，无需注册。Context-OS 工具家族。"
+    />
+    <link rel="canonical" href="https://canju.contextlm.top/" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="shortcut icon" href="/icon.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "象棋残局破解器",
+        "alternateName": "canju · Chinese Chess Endgame Solver",
+        "url": "https://canju.contextlm.top/",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "zh-CN",
+        "description": "在线中国象棋残局破解工具：输入 FEN 局面，内置 C++ 规则引擎与 Pikafish 强力分析，实时给出评分、连杀路线与最优着法。",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+        "isPartOf": { "@type": "Organization", "name": "ContextLM", "url": "https://contextlm.top/" }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <!-- 预渲染内容：JS 加载前可见，供无脚本环境与搜索引擎/AI 提取 -->
+      <main>
+        <h1>象棋残局破解器</h1>
+        <p>
+          象棋残局破解器（canju）是一个免费在线的中国象棋残局求解工具。输入任意残局局面（FEN），
+          内置的 C++ 象棋规则引擎与 Pikafish 强力分析引擎会实时计算双方胜败走势，给出精确评分、
+          连杀路线与每一步最优着法，帮助你破解排局、验证习题、研究残局定式。
+        </p>
+        <h2>方法与数据</h2>
+        <p>
+          求解方法：规则引擎（C++20，走法生成 / 将军 / 胜负判定，18 项单元测试全部通过）负责合法性与终局判定；
+          分析数据来自开源引擎 <a href="https://github.com/official-pikafish/Pikafish" rel="noopener">Pikafish</a>（UCCI 协议），
+          输出局面评分（厘兵值）与最佳着法序列（PV）。来源与实现细节见
+          <a href="https://contextlm.top/">ContextLM</a>。
+        </p>
+        <h2>怎么用</h2>
+        <ul>
+          <li>打开页面即进入交互棋盘，支持粘贴 FEN 局面串</li>
+          <li>引擎实时分析，显示评分与连杀路线</li>
+          <li>着法变化即时重算，可逐步推演验证</li>
+        </ul>
+        <h2>适用人群</h2>
+        <p>
+          适合象棋爱好者验证残局答案、排局作者检验作品唯一解、教练出题与学生自测。
+          无需注册，浏览器直接使用。内容更新：2026-08-15。
+        </p>
+      </main>
+    </div>
+    <noscript>
+      象棋残局破解器需要启用 JavaScript 进行交互分析；引擎与规则说明见上方介绍。
+      部署方：ContextLM（https://contextlm.top/）。
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

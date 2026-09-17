@@ -1,0 +1,176 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - heading "象棋残局破解器" [level=1] [ref=f1e5]
+    - paragraph [ref=f1e6]: 拖拽布棋 · 标准术语坐标 · 引擎分析
+  - main [ref=f1e7]:
+    - generic [ref=f1e8]:
+      - img "象棋棋盘" [ref=f1e10]:
+        - generic [ref=f1e17]: 楚 河
+        - generic [ref=f1e18]: 漢 界
+        - generic [ref=f1e19]: 九
+        - generic [ref=f1e20]: 八
+        - generic [ref=f1e21]: 七
+        - generic [ref=f1e22]: 六
+        - generic [ref=f1e23]: 五
+        - generic [ref=f1e24]: 四
+        - generic [ref=f1e25]: 三
+        - generic [ref=f1e26]: 二
+        - generic [ref=f1e27]: 一
+        - generic [ref=f1e28]: "1"
+        - generic [ref=f1e29]: "2"
+        - generic [ref=f1e30]: "3"
+        - generic [ref=f1e31]: "4"
+        - generic [ref=f1e32]: "5"
+        - generic [ref=f1e33]: "6"
+        - generic [ref=f1e34]: "7"
+        - generic [ref=f1e35]: "8"
+        - generic [ref=f1e36]: "9"
+        - generic [ref=f1e37]:
+          - generic: 車
+        - generic [ref=f1e40]:
+          - generic: 馬
+        - generic [ref=f1e43]:
+          - generic: 象
+        - generic [ref=f1e46]:
+          - generic: 士
+        - generic [ref=f1e49]:
+          - generic: 將
+        - generic [ref=f1e52]:
+          - generic: 士
+        - generic [ref=f1e55]:
+          - generic: 象
+        - generic [ref=f1e58]:
+          - generic: 馬
+        - generic [ref=f1e61]:
+          - generic: 車
+        - generic [ref=f1e64]:
+          - generic: 砲
+        - generic [ref=f1e67]:
+          - generic: 砲
+        - generic [ref=f1e70]:
+          - generic: 卒
+        - generic [ref=f1e73]:
+          - generic: 卒
+        - generic [ref=f1e76]:
+          - generic: 卒
+        - generic [ref=f1e79]:
+          - generic: 卒
+        - generic [ref=f1e82]:
+          - generic: 卒
+        - generic [ref=f1e85]:
+          - generic: 兵
+        - generic [ref=f1e88]:
+          - generic: 兵
+        - generic [ref=f1e91]:
+          - generic: 兵
+        - generic [ref=f1e94]:
+          - generic: 兵
+        - generic [ref=f1e97]:
+          - generic: 兵
+        - generic [ref=f1e100]:
+          - generic: 炮
+        - generic [ref=f1e103]:
+          - generic: 炮
+        - generic [ref=f1e106]:
+          - generic: 車
+        - generic [ref=f1e109]:
+          - generic: 馬
+        - generic [ref=f1e112]:
+          - generic: 相
+        - generic [ref=f1e115]:
+          - generic: 仕
+        - generic [ref=f1e118]:
+          - generic: 帥
+        - generic [ref=f1e121]:
+          - generic: 仕
+        - generic [ref=f1e124]:
+          - generic: 相
+        - generic [ref=f1e127]:
+          - generic: 馬
+        - generic [ref=f1e130]:
+          - generic: 車
+      - generic [ref=f1e134]: 路标：底边红方「一→九」（右→左），顶边黑方「1→9」（左→右）
+    - generic [ref=f1e135]:
+      - generic [ref=f1e136]:
+        - generic [ref=f1e137]:
+          - generic [ref=f1e138]: 模式
+          - generic [ref=f1e139]:
+            - button "布棋" [ref=f1e140] [cursor=pointer]
+            - button "分析" [ref=f1e141] [cursor=pointer]
+        - generic [ref=f1e142]:
+          - button "初始局面" [ref=f1e143] [cursor=pointer]
+          - button "清空" [ref=f1e144] [cursor=pointer]
+          - button "单车胜单将" [ref=f1e145] [cursor=pointer]
+          - button "马仕例" [ref=f1e146] [cursor=pointer]
+        - generic [ref=f1e147]:
+          - generic [ref=f1e148]: 行棋方
+          - generic [ref=f1e149]:
+            - button "红先" [ref=f1e150] [cursor=pointer]
+            - button "黑先" [ref=f1e151] [cursor=pointer]
+      - generic [ref=f1e152]:
+        - generic [ref=f1e153]: 局面 FEN（可粘贴）
+        - textbox [ref=f1e154]: rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1
+        - generic [ref=f1e155]:
+          - button "复制 FEN" [ref=f1e156] [cursor=pointer]
+          - button "应用 FEN" [ref=f1e157] [cursor=pointer]
+      - generic [ref=f1e158]:
+        - generic [ref=f1e159]: 盘面棋子（标准术语）
+        - generic [ref=f1e160]:
+          - generic [ref=f1e161]: 黑车1·10
+          - generic [ref=f1e162]: 黑马2·10
+          - generic [ref=f1e163]: 黑象3·10
+          - generic [ref=f1e164]: 黑士4·10
+          - generic [ref=f1e165]: 黑将5·10
+          - generic [ref=f1e166]: 黑士6·10
+          - generic [ref=f1e167]: 黑象7·10
+          - generic [ref=f1e168]: 黑马8·10
+          - generic [ref=f1e169]: 黑车9·10
+          - generic [ref=f1e170]: 黑炮2·8
+          - generic [ref=f1e171]: 黑炮8·8
+          - generic [ref=f1e172]: 黑卒1·7
+          - generic [ref=f1e173]: 黑卒3·7
+          - generic [ref=f1e174]: 黑卒5·7
+          - generic [ref=f1e175]: 黑卒7·7
+          - generic [ref=f1e176]: 黑卒9·7
+          - generic [ref=f1e177]: 红兵九·4
+          - generic [ref=f1e178]: 红兵七·4
+          - generic [ref=f1e179]: 红兵五·4
+          - generic [ref=f1e180]: 红兵三·4
+          - generic [ref=f1e181]: 红兵一·4
+          - generic [ref=f1e182]: 红炮八·3
+          - generic [ref=f1e183]: 红炮二·3
+          - generic [ref=f1e184]: 红车九·1
+          - generic [ref=f1e185]: 红马八·1
+          - generic [ref=f1e186]: 红相七·1
+          - generic [ref=f1e187]: 红仕六·1
+          - generic [ref=f1e188]: 红帅五·1
+          - generic [ref=f1e189]: 红仕四·1
+          - generic [ref=f1e190]: 红相三·1
+          - generic [ref=f1e191]: 红马二·1
+          - generic [ref=f1e192]: 红车一·1
+      - generic [ref=f1e193]:
+        - generic [ref=f1e194]:
+          - generic [ref=f1e195]:
+            - text: 搜索深度
+            - spinbutton "搜索深度" [ref=f1e196]: "14"
+          - generic [ref=f1e197]: 红方行棋
+        - button "开始分析" [ref=f1e199] [cursor=pointer]
+      - generic [ref=f1e200]:
+        - generic [ref=f1e201]:
+          - generic [ref=f1e202]: 评分
+          - text: —
+        - generic [ref=f1e203]:
+          - generic [ref=f1e204]: 深度
+          - text: —
+        - generic [ref=f1e205]:
+          - generic [ref=f1e206]: 节点
+          - text: —
+        - generic [ref=f1e207]:
+          - generic [ref=f1e208]: 最佳着
+          - text: —
+      - generic [ref=f1e209]:
+        - generic [ref=f1e210]: 主变（中式记谱）
+        - generic [ref=f1e212]: 分析后显示
+      - generic [ref=f1e213]:
+        - generic [ref=f1e214]: 迭代加深历史
+        - generic [ref=f1e216]: 暂无

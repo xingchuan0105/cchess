@@ -1,0 +1,176 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "象棋残局破解器" [level=1] [ref=e5]
+    - paragraph [ref=e6]: 拖拽布棋 · 标准术语坐标 · 引擎分析
+  - main [ref=e7]:
+    - generic [ref=e8]:
+      - img "象棋棋盘" [ref=e10]:
+        - generic [ref=e17]: 楚 河
+        - generic [ref=e18]: 漢 界
+        - generic [ref=e19]: 九
+        - generic [ref=e20]: 八
+        - generic [ref=e21]: 七
+        - generic [ref=e22]: 六
+        - generic [ref=e23]: 五
+        - generic [ref=e24]: 四
+        - generic [ref=e25]: 三
+        - generic [ref=e26]: 二
+        - generic [ref=e27]: 一
+        - generic [ref=e28]: "1"
+        - generic [ref=e29]: "2"
+        - generic [ref=e30]: "3"
+        - generic [ref=e31]: "4"
+        - generic [ref=e32]: "5"
+        - generic [ref=e33]: "6"
+        - generic [ref=e34]: "7"
+        - generic [ref=e35]: "8"
+        - generic [ref=e36]: "9"
+        - generic [ref=e37]:
+          - generic: 車
+        - generic [ref=e40]:
+          - generic: 馬
+        - generic [ref=e43]:
+          - generic: 象
+        - generic [ref=e46]:
+          - generic: 士
+        - generic [ref=e49]:
+          - generic: 將
+        - generic [ref=e52]:
+          - generic: 士
+        - generic [ref=e55]:
+          - generic: 象
+        - generic [ref=e58]:
+          - generic: 馬
+        - generic [ref=e61]:
+          - generic: 車
+        - generic [ref=e64]:
+          - generic: 砲
+        - generic [ref=e67]:
+          - generic: 砲
+        - generic [ref=e70]:
+          - generic: 卒
+        - generic [ref=e73]:
+          - generic: 卒
+        - generic [ref=e76]:
+          - generic: 卒
+        - generic [ref=e79]:
+          - generic: 卒
+        - generic [ref=e82]:
+          - generic: 卒
+        - generic [ref=e85]:
+          - generic: 兵
+        - generic [ref=e88]:
+          - generic: 兵
+        - generic [ref=e91]:
+          - generic: 兵
+        - generic [ref=e94]:
+          - generic: 兵
+        - generic [ref=e97]:
+          - generic: 兵
+        - generic [ref=e100]:
+          - generic: 炮
+        - generic [ref=e103]:
+          - generic: 炮
+        - generic [ref=e106]:
+          - generic: 車
+        - generic [ref=e109]:
+          - generic: 馬
+        - generic [ref=e112]:
+          - generic: 相
+        - generic [ref=e115]:
+          - generic: 仕
+        - generic [ref=e118]:
+          - generic: 帥
+        - generic [ref=e121]:
+          - generic: 仕
+        - generic [ref=e124]:
+          - generic: 相
+        - generic [ref=e127]:
+          - generic: 馬
+        - generic [ref=e130]:
+          - generic: 車
+      - generic [ref=e134]: 路标：底边红方「一→九」（右→左），顶边黑方「1→9」（左→右）
+    - generic [ref=e135]:
+      - generic [ref=e136]:
+        - generic [ref=e137]:
+          - generic [ref=e138]: 模式
+          - generic [ref=e139]:
+            - button "布棋" [ref=e140] [cursor=pointer]
+            - button "分析" [ref=e141] [cursor=pointer]
+        - generic [ref=e142]:
+          - button "初始局面" [ref=e143] [cursor=pointer]
+          - button "清空" [ref=e144] [cursor=pointer]
+          - button "单车胜单将" [ref=e145] [cursor=pointer]
+          - button "马仕例" [ref=e146] [cursor=pointer]
+        - generic [ref=e147]:
+          - generic [ref=e148]: 行棋方
+          - generic [ref=e149]:
+            - button "红先" [ref=e150] [cursor=pointer]
+            - button "黑先" [ref=e151] [cursor=pointer]
+      - generic [ref=e152]:
+        - generic [ref=e153]: 局面 FEN（可粘贴）
+        - textbox [ref=e154]: rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1
+        - generic [ref=e155]:
+          - button "复制 FEN" [ref=e156] [cursor=pointer]
+          - button "应用 FEN" [ref=e157] [cursor=pointer]
+      - generic [ref=e158]:
+        - generic [ref=e159]: 盘面棋子（标准术语）
+        - generic [ref=e160]:
+          - generic [ref=e161]: 黑车1·10
+          - generic [ref=e162]: 黑马2·10
+          - generic [ref=e163]: 黑象3·10
+          - generic [ref=e164]: 黑士4·10
+          - generic [ref=e165]: 黑将5·10
+          - generic [ref=e166]: 黑士6·10
+          - generic [ref=e167]: 黑象7·10
+          - generic [ref=e168]: 黑马8·10
+          - generic [ref=e169]: 黑车9·10
+          - generic [ref=e170]: 黑炮2·8
+          - generic [ref=e171]: 黑炮8·8
+          - generic [ref=e172]: 黑卒1·7
+          - generic [ref=e173]: 黑卒3·7
+          - generic [ref=e174]: 黑卒5·7
+          - generic [ref=e175]: 黑卒7·7
+          - generic [ref=e176]: 黑卒9·7
+          - generic [ref=e177]: 红兵九·4
+          - generic [ref=e178]: 红兵七·4
+          - generic [ref=e179]: 红兵五·4
+          - generic [ref=e180]: 红兵三·4
+          - generic [ref=e181]: 红兵一·4
+          - generic [ref=e182]: 红炮八·3
+          - generic [ref=e183]: 红炮二·3
+          - generic [ref=e184]: 红车九·1
+          - generic [ref=e185]: 红马八·1
+          - generic [ref=e186]: 红相七·1
+          - generic [ref=e187]: 红仕六·1
+          - generic [ref=e188]: 红帅五·1
+          - generic [ref=e189]: 红仕四·1
+          - generic [ref=e190]: 红相三·1
+          - generic [ref=e191]: 红马二·1
+          - generic [ref=e192]: 红车一·1
+      - generic [ref=e193]:
+        - generic [ref=e194]:
+          - generic [ref=e195]:
+            - text: 搜索深度
+            - spinbutton "搜索深度" [ref=e196]: "14"
+          - generic [ref=e197]: 红方行棋
+        - button "开始分析" [ref=e199] [cursor=pointer]
+      - generic [ref=e200]:
+        - generic [ref=e201]:
+          - generic [ref=e202]: 评分
+          - text: —
+        - generic [ref=e203]:
+          - generic [ref=e204]: 深度
+          - text: —
+        - generic [ref=e205]:
+          - generic [ref=e206]: 节点
+          - text: —
+        - generic [ref=e207]:
+          - generic [ref=e208]: 最佳着
+          - text: —
+      - generic [ref=e209]:
+        - generic [ref=e210]: 主变（中式记谱）
+        - generic [ref=e212]: 分析后显示
+      - generic [ref=e213]:
+        - generic [ref=e214]: 迭代加深历史
+        - generic [ref=e216]: 暂无

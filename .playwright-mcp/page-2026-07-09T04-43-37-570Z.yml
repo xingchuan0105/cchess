@@ -1,0 +1,150 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - heading "象棋残局破解器" [level=1] [ref=f3e5]
+    - paragraph [ref=f3e6]: 拖拽布棋 · 标准术语坐标 · 引擎分析
+  - main [ref=f3e7]:
+    - generic [ref=f3e8]:
+      - img "象棋棋盘" [ref=f3e10]:
+        - generic [ref=f3e17]: 楚 河
+        - generic [ref=f3e18]: 漢 界
+        - generic [ref=f3e19]: 九
+        - generic [ref=f3e20]: 八
+        - generic [ref=f3e21]: 七
+        - generic [ref=f3e22]: 六
+        - generic [ref=f3e23]: 五
+        - generic [ref=f3e24]: 四
+        - generic [ref=f3e25]: 三
+        - generic [ref=f3e26]: 二
+        - generic [ref=f3e27]: 一
+        - generic [ref=f3e28]: "1"
+        - generic [ref=f3e29]: "2"
+        - generic [ref=f3e30]: "3"
+        - generic [ref=f3e31]: "4"
+        - generic [ref=f3e32]: "5"
+        - generic [ref=f3e33]: "6"
+        - generic [ref=f3e34]: "7"
+        - generic [ref=f3e35]: "8"
+        - generic [ref=f3e36]: "9"
+      - generic [ref=f3e38]: 路标：底边红方「一→九」（右→左），顶边黑方「1→9」（左→右）
+      - generic [ref=f3e39]:
+        - generic [ref=f3e40]:
+          - generic [ref=f3e41]: 红方棋盒
+          - button "帥 帅 ×1" [ref=f3e42]:
+            - generic [ref=f3e43]: 帥
+            - generic [ref=f3e44]: 帅
+            - generic [ref=f3e45]: ×1
+          - button "仕 仕 ×2" [ref=f3e46]:
+            - generic [ref=f3e47]: 仕
+            - generic [ref=f3e48]: 仕
+            - generic [ref=f3e49]: ×2
+          - button "相 相 ×2" [ref=f3e50]:
+            - generic [ref=f3e51]: 相
+            - generic [ref=f3e52]: 相
+            - generic [ref=f3e53]: ×2
+          - button "馬 马 ×2" [ref=f3e54]:
+            - generic [ref=f3e55]: 馬
+            - generic [ref=f3e56]: 马
+            - generic [ref=f3e57]: ×2
+          - button "車 车 ×2" [ref=f3e58]:
+            - generic [ref=f3e59]: 車
+            - generic [ref=f3e60]: 车
+            - generic [ref=f3e61]: ×2
+          - button "炮 炮 ×2" [ref=f3e62]:
+            - generic [ref=f3e63]: 炮
+            - generic [ref=f3e64]: 炮
+            - generic [ref=f3e65]: ×2
+          - button "兵 兵 ×5" [ref=f3e66]:
+            - generic [ref=f3e67]: 兵
+            - generic [ref=f3e68]: 兵
+            - generic [ref=f3e69]: ×5
+        - generic [ref=f3e70]:
+          - generic [ref=f3e71]: 黑方棋盒
+          - button "將 将 ×1" [ref=f3e72]:
+            - generic [ref=f3e73]: 將
+            - generic [ref=f3e74]: 将
+            - generic [ref=f3e75]: ×1
+          - button "士 士 ×2" [ref=f3e76]:
+            - generic [ref=f3e77]: 士
+            - generic [ref=f3e78]: 士
+            - generic [ref=f3e79]: ×2
+          - button "象 象 ×2" [ref=f3e80]:
+            - generic [ref=f3e81]: 象
+            - generic [ref=f3e82]: 象
+            - generic [ref=f3e83]: ×2
+          - button "馬 马 ×2" [ref=f3e84]:
+            - generic [ref=f3e85]: 馬
+            - generic [ref=f3e86]: 马
+            - generic [ref=f3e87]: ×2
+          - button "車 车 ×2" [ref=f3e88]:
+            - generic [ref=f3e89]: 車
+            - generic [ref=f3e90]: 车
+            - generic [ref=f3e91]: ×2
+          - button "砲 炮 ×2" [ref=f3e92]:
+            - generic [ref=f3e93]: 砲
+            - generic [ref=f3e94]: 炮
+            - generic [ref=f3e95]: ×2
+          - button "卒 卒 ×5" [ref=f3e96]:
+            - generic [ref=f3e97]: 卒
+            - generic [ref=f3e98]: 卒
+            - generic [ref=f3e99]: ×5
+        - paragraph [ref=f3e100]:
+          - text: 标准一副：1帅/将·2仕士·2相象·2马·2车·2炮·5兵卒。拖到交叉点落子；盘上拖动改位；
+          - strong [ref=f3e101]: 拖出棋盘或双击
+          - text: 均可删除。
+    - generic [ref=f3e102]:
+      - generic [ref=f3e103]:
+        - generic [ref=f3e104]:
+          - generic [ref=f3e105]: 模式
+          - generic [ref=f3e106]:
+            - button "布棋" [ref=f3e107] [cursor=pointer]
+            - button "分析" [ref=f3e108] [cursor=pointer]
+        - generic [ref=f3e109]:
+          - button "初始局面" [ref=f3e110] [cursor=pointer]
+          - button "清空" [ref=f3e111] [cursor=pointer]
+          - button "单车胜单将" [ref=f3e112] [cursor=pointer]
+          - button "马仕例" [ref=f3e113] [cursor=pointer]
+        - generic [ref=f3e114]:
+          - generic [ref=f3e115]: 行棋方
+          - generic [ref=f3e116]:
+            - button "红先" [ref=f3e117] [cursor=pointer]
+            - button "黑先" [ref=f3e118] [cursor=pointer]
+      - generic [ref=f3e119]:
+        - generic [ref=f3e120]: 局面 FEN（可粘贴）
+        - textbox [ref=f3e121]: 9/9/9/9/9/9/9/9/9/9 w - - 0 1
+        - generic [ref=f3e122]:
+          - button "复制 FEN" [ref=f3e123] [cursor=pointer]
+          - button "应用 FEN" [ref=f3e124] [cursor=pointer]
+      - generic [ref=f3e125]:
+        - generic [ref=f3e126]: 局面提示（不阻止分析）
+        - list [ref=f3e127]:
+          - listitem [ref=f3e128]: 缺少红帅
+          - listitem [ref=f3e129]: 缺少黑将
+      - generic [ref=f3e130]:
+        - generic [ref=f3e131]: 盘面棋子（标准术语）
+        - generic [ref=f3e133]: 空棋盘
+      - generic [ref=f3e134]:
+        - generic [ref=f3e135]:
+          - generic [ref=f3e136]:
+            - text: 搜索深度
+            - spinbutton "搜索深度" [ref=f3e137]: "14"
+          - generic [ref=f3e138]: 红方行棋
+        - button "开始分析" [ref=f3e140] [cursor=pointer]
+      - generic [ref=f3e141]:
+        - generic [ref=f3e142]:
+          - generic [ref=f3e143]: 评分
+          - text: —
+        - generic [ref=f3e144]:
+          - generic [ref=f3e145]: 深度
+          - text: —
+        - generic [ref=f3e146]:
+          - generic [ref=f3e147]: 节点
+          - text: —
+        - generic [ref=f3e148]:
+          - generic [ref=f3e149]: 最佳着
+          - text: —
+      - generic [ref=f3e150]:
+        - generic [ref=f3e151]: 主变（中式记谱）
+        - generic [ref=f3e153]: 分析后显示
+      - generic [ref=f3e154]:
+        - generic [ref=f3e155]: 迭代加深历史
+        - generic [ref=f3e157]: 暂无

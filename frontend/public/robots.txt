@@ -1,0 +1,5 @@
+# canju · 象棋残局破解器
+User-agent: *
+Allow: /
+
+Sitemap: https://canju.contextlm.top/sitemap.xml
