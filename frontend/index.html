@@ -6,9 +6,19 @@
     <title>象棋残局破解器 — 在线中国象棋残局求解</title>
     <meta
       name="description"
-      content="在线中国象棋残局破解工具：输入 FEN 局面，内置 C++ 规则引擎与 Pikafish 强力分析，实时给出评分、连杀路线与最优着法。免费使用，无需注册。Context-OS 工具家族。"
+      content="在线中国象棋残局破解工具：输入 FEN 局面，内置 C++ 规则引擎与 Pikafish 强力分析，实时给出评分、连杀路线与最优着法。免费使用，无需注册。ContextLM 工具家族。"
     />
     <link rel="canonical" href="https://canju.contextlm.top/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="象棋残局破解器 · canju" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://canju.contextlm.top/" />
+    <meta property="og:title" content="象棋残局破解器 — 在线中国象棋残局求解" />
+    <meta property="og:description" content="输入 FEN 局面，实时给出评分、连杀路线与最优着法。免费使用，无需注册。" />
+    <meta property="og:image" content="https://canju.contextlm.top/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
     <link rel="shortcut icon" href="/icon.svg" />
     <script type="application/ld+json">
@@ -23,7 +33,8 @@
         "inLanguage": "zh-CN",
         "description": "在线中国象棋残局破解工具：输入 FEN 局面，内置 C++ 规则引擎与 Pikafish 强力分析，实时给出评分、连杀路线与最优着法。",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
-        "isPartOf": { "@type": "Organization", "name": "ContextLM", "url": "https://contextlm.top/" }
+        "isPartOf": { "@type": "Organization", "@id": "https://contextlm.top/#org", "name": "ContextLM", "url": "https://contextlm.top/" },
+        "author": { "@type": "Person", "@id": "https://contextlm.top/#xingchuan", "name": "邢川" }
       }
     </script>
   </head>
@@ -53,8 +64,17 @@
         <h2>适用人群</h2>
         <p>
           适合象棋爱好者验证残局答案、排局作者检验作品唯一解、教练出题与学生自测。
-          无需注册，浏览器直接使用。内容更新：2026-08-15。
+          无需注册，浏览器直接使用。内容更新：2026-09-24。
         </p>
+        <h2>常见问题</h2>
+        <dl>
+          <dt>什么是 FEN？</dt>
+          <dd>FEN 是用一行文本描述棋盘局面的记谱格式：逐行记录棋子位置，并注明轮到哪一方走棋。把局面的 FEN 串粘贴进来即可开始分析。</dd>
+          <dt>评分怎么读？</dt>
+          <dd>评分以兵为单位显示（+1.00 约等于多一个兵的优势，换算自引擎的厘兵值），正数表示轮到走棋的一方占优；出现连杀时显示「红杀 N」或「黑杀 N」，并列出最优着法序列。</dd>
+          <dt>收费或需要注册吗？</dt>
+          <dd>不收费，也无需注册，打开浏览器即可使用。</dd>
+        </dl>
       </main>
     </div>
     <noscript>
