@@ -378,7 +378,7 @@ textarea {
 
 .btn {
   border: 1px solid transparent;
-  border-radius: 999px;
+  border-radius: 8px;
   padding: 8px 16px;
   cursor: pointer;
   transition: transform 0.08s ease, opacity 0.15s ease;
@@ -389,8 +389,8 @@ textarea {
 }
 
 .btn.primary {
-  background: var(--primary);
-  color: var(--primary-ink);
+  background: hsl(var(--cta-background));
+  color: hsl(var(--cta-foreground));
 }
 
 .btn.danger {
@@ -540,4 +540,17 @@ textarea {
 
 .cos-chrome-footer-nav a:hover {
   color: var(--cos-link, hsl(var(--accent)));
+}
+
+@media (max-width: 767px) {
+  .cos-chrome-nav a {
+    display: none;
+  }
+  .cos-chrome-brand {
+    white-space: nowrap;
+  }
+  .cos-chrome-nav {
+    gap: 8px;
+    flex-wrap: nowrap;
+  }
 }
