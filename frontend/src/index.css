@@ -18,11 +18,12 @@
   --cos-chrome-border: hsl(var(--border));
   --cos-chrome-fg: hsl(var(--foreground));
   --cos-chrome-muted: hsl(var(--muted-foreground));
-  --cos-link: hsl(var(--accent));
-  font-family: 'IBM Plex Sans', 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif;
+  /* 选中态用 accent-text，保证 14px 文本在纯白上 ≥4.5:1 */
+  --cos-link: hsl(var(--accent-text));
+  font-family: "Inter", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
   line-height: 1.45;
   color: var(--ink);
-  background: radial-gradient(circle at top left, #fff8ec, var(--bg) 55%);
+  background: hsl(var(--background));
 }
 
 * {
@@ -61,14 +62,14 @@ textarea {
   gap: 10px;
   color: inherit;
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 500;
   font-size: 1rem;
 }
 
 .cos-chrome-mark {
   width: 28px;
   height: 28px;
-  border-radius: 6px;
+  border-radius: 8px;
   flex-shrink: 0;
   display: block;
   color: hsl(var(--accent));
@@ -96,7 +97,7 @@ textarea {
 
 .cos-chrome-nav .active {
   color: var(--cos-link);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .cos-lang-switch {
@@ -116,7 +117,7 @@ textarea {
 
 .cos-lang-switch button.active {
   color: var(--cos-link, hsl(var(--accent)));
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .app {
@@ -133,7 +134,7 @@ textarea {
   margin: 0;
   font-size: 1.5rem;
   letter-spacing: -0.02em;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .sub {
@@ -160,7 +161,7 @@ textarea {
   justify-content: center;
   background: var(--board-card);
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 12px;
   padding: 18px;
   box-shadow: var(--shadow);
 }
@@ -188,7 +189,7 @@ textarea {
 
 .hover-sq {
   color: var(--board-accent);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .palette {
@@ -207,7 +208,7 @@ textarea {
 .palette-label {
   min-width: 4.5em;
   font-size: 0.85rem;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--board-muted);
 }
 
@@ -262,7 +263,7 @@ textarea {
   justify-content: center;
   border-radius: 50%;
   font-family: 'Noto Serif SC', 'Songti SC', serif;
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.95rem;
 }
 
@@ -280,7 +281,7 @@ textarea {
 
 .chip-name {
   font-size: 0.85rem;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .chip-count {
@@ -311,7 +312,7 @@ textarea {
 .piece-tag {
   font-size: 0.82rem;
   background: #f0e8dc;
-  border-radius: 6px;
+  border-radius: 8px;
   padding: 2px 8px;
   color: var(--ink);
 }
@@ -333,9 +334,10 @@ textarea {
 }
 
 .card {
-  background: var(--board-card);
-  border: 1px solid var(--line);
-  border-radius: 14px;
+  /* 控件面板走白底工作台；棋盘与棋子保留木色/纸色作为领域材料 */
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 12px;
   padding: 14px 16px;
   box-shadow: var(--shadow);
 }
@@ -345,14 +347,14 @@ textarea {
   font-size: 0.85rem;
   color: var(--board-muted);
   margin-bottom: 8px;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .fen-input {
   width: 100%;
   resize: vertical;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 8px;
   padding: 10px 12px;
   background: #fff;
   color: var(--ink);
@@ -421,7 +423,7 @@ textarea {
   border-radius: 999px;
   background: #f0e4d4;
   color: var(--board-muted);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .side-badge[data-side='r'] {
@@ -455,7 +457,7 @@ textarea {
 
 .stat-value {
   font-size: 1.15rem;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .stat-value.score {
@@ -479,7 +481,7 @@ textarea {
   font-size: 0.85rem;
   background: #eef4ff;
   color: #1d4f9c;
-  border-radius: 6px;
+  border-radius: 8px;
   padding: 2px 8px;
 }
 

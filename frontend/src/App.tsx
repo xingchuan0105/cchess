@@ -444,8 +444,9 @@ export default function App() {
           </div>
 
           <div className="card">
-            <label className="label">局面 FEN（可粘贴）</label>
+            <label className="label" htmlFor="fen-input">局面 FEN（可粘贴）</label>
             <textarea
+              id="fen-input"
               className="fen-input"
               rows={3}
               value={mode === 'edit' ? fen : fenText}
